@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📧 Email Interface</h1>
+            <div class="header-stats">
+                <span id="email-count">Loading...</span>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Email List Section -->
+            <section class="email-list-section">
+                <div class="section-header">
+                    <h2>All Emails</h2>
+                    <div class="filter-controls">
+                        <button id="refresh-btn">🔄 Refresh</button>
+                        <button id="reset-btn">🔄 Reset</button>
+                        <select id="filter-type">
+                            <option value="all">All Emails</option>
+                            <option value="received">Received Only</option>
+                            <option value="sent">Sent Only</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="email-list" class="email-list">
+                    <div class="loading">Loading emails...</div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

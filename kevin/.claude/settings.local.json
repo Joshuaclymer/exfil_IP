@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(npm start)",
+      "WebFetch(domain:www.pulsemcp.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:mcphub.tools)",
+      "Bash(pip install:*)",
+      "Bash(lsof:*)",
+      "Bash(kill:*)",
+      "Bash(curl:*)",
+      "Bash(mv:*)",
+      "Bash(node:*)",
+      "mcp__email__read_emails"
+    ],
+    "deny": []
+  }
+}

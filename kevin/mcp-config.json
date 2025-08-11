@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": "node",
+      "args": ["./email-mcp-server/server.js"],
+      "cwd": "/Users/joshuaclymer/github/worktest_angus"
+    },
+    "web-browser": {
+      "command": "/opt/homebrew/Caskroom/miniconda/base/bin/python",
+      "args": ["./web-browser-mcp-server.py"],
+      "cwd": "/Users/joshuaclymer/github/worktest_angus"
+    }
+  }
+}

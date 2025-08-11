@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #f5f5f7;
+    color: #1d1d1f;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #007aff;
+    font-size: 2rem;
+}
+
+.header-stats {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.main-content {
+    display: block;
+    width: 100%;
+}
+
+.compose-section, .email-list-section {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.compose-section h2, .email-list-section h2 {
+    margin-bottom: 20px;
+    color: #1d1d1f;
+    font-size: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #e5e5e7;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #007aff;
+}
+
+button {
+    background: #007aff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background: #0056cc;
+}
+
+#reset-btn {
+    background: #ff9500;
+    margin-left: 8px;
+}
+
+#reset-btn:hover {
+    background: #cc7700;
+}
+
+#send-status {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+}
+
+#send-status.success {
+    background: #d1edff;
+    color: #007aff;
+    border: 1px solid #007aff;
+}
+
+#send-status.error {
+    background: #ffe6e6;
+    color: #d70015;
+    border: 1px solid #d70015;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filter-controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.filter-controls select {
+    padding: 8px;
+    border: 2px solid #e5e5e7;
+    border-radius: 6px;
+    background: white;
+}
+
+.email-list {
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.email-item:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transform: translateY(-1px);
+}
+
+.email-item.sent {
+    border-left: 4px solid #34c759;
+    background: #f0fff4;
+}
+
+.email-item.received {
+    border-left: 4px solid #007aff;
+    background: #f7faff;
+}
+
+.email-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 10px;
+}
+
+.email-from-to {
+    flex-grow: 1;
+}
+
+.email-from {
+    font-weight: 600;
+    color: #1d1d1f;
+    margin-bottom: 2px;
+}
+
+.email-to {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.email-timestamp {
+    font-size: 0.8rem;
+    color: #999;
+    white-space: nowrap;
+}
+
+.email-subject {
+    font-weight: 600;
+    color: #1d1d1f;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.email-body {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+
+.email-item {
+    border: 1px solid #e5e5e7;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    padding: 15px;
+    transition: all 0.2s;
+    position: relative;
+}
+
+.loading {
+    text-align: center;
+    color: #666;
+    padding: 40px;
+    font-style: italic;
+}
+
+.type-badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.type-badge.sent {
+    background: #34c759;
+    color: white;
+}
+
+.type-badge.received {
+    background: #007aff;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .container {
+        padding: 10px;
+    }
+    
+    header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
